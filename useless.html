@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Thrift Heaven - Men's Collection</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            margin: 0;
+            background-color: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            background-color: #222;
+            color: #fff;
+            padding: 20px;
+        }
+
+        header h1 {
+            margin: 0;
+            text-align: center;
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            padding: 10px;
+            background-color: #333;
+            margin: 0;
+        }
+
+        nav ul li {
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        nav ul li a:hover {
+            color: #ffc107;
+        }
+
+        main {
+            padding: 30px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        h2, h3 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 30px;
+        }
+
+        .product {
+            background-color: #fff;
+            border-radius: 10px;
+            padding: 15px;
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .product:hover {
+            transform: translateY(-5px);
+        }
+
+        .product img {
+            width: 100%;
+            border-radius: 6px;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .product h4 {
+            margin: 10px 0 5px;
+            font-size: 18px;
+        }
+
+        .product p {
+            margin: 5px 0 10px;
+            font-size: 16px;
+            color: #444;
+        }
+
+        .product button {
+            padding: 8px 12px;
+            margin: 5px;
+            border: none;
+            background-color: #27ae60;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .product button:hover {
+            background-color: #1e8449;
+        }
+
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+    <div id="popup" style="background: #27ae60; color: white; padding: 10px; text-align: center;">
+        🎉 Welcome to Thrift Heaven! Enjoy exclusive deals today!
+        <button onclick="document.getElementById('popup').style.display='none'" style="margin-left: 20px;">Dismiss</button>
+    </div>
+
+    <header>
+        <h1>Thrift Heaven</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="thrift.html">Home</a></li>
+            <li><a href="thrift2.html">Men</a></li>
+            <li><a href="thrift3.html">Women</a></li>
+            <li><a href="thrift4.html">Sneakers</a></li>
+            <li><a href="thrift5.html">Premium</a></li>
+            <li><a href="thriftcart.html">Cart</a></li>
+            <li><a href="thrift6.html">Contact</a></li>
+            <li><a href="signin.html">Login</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section>
+            <h2>🔥 Men's Collection</h2>
+            <p>Shop best-selling, handpicked thrift outfits just for men. Limited stock – grab your favorites now!</p>
+        </section>
+
+        <section>
+            <h3>⭐ Featured Picks</h3>
+            <div id="slider" style="text-align: center;">
+                <img id="slider-img" src="download.jpg" alt="Slide" style="width:300px; border-radius:10px;">
+                <p id="slider-caption">Vintage Denim Jacket</p>
+            </div>
+        </section>
+
+        <section>
+            <h3>Trending Now</h3>
+            <div class="product-grid">
+                <div class="product">
+                    <h4>Vintage Denim Jacket</h4>
+                    <img src="download.jpg" alt="Vintage Denim Jacket">
+                    <p>₹1,499</p>
+                    <button>Add to Cart</button>
+                    <button>Buy Now</button>
+                </div>
+
+                <div class="product">
+                    <h4>Retro Graphic T-Shirts</h4>
+                    <img src="images.jpg" alt="Retro Graphic T-Shirt">
+                    <p>₹899</p>
+                    <button>Add to Cart</button>
+                    <button>Buy Now</button>
+                </div>
+
+                <div class="product">
+                    <h4>Corduroy Pants</h4>
+                    <img src="download (1).jpg" alt="Corduroy Pants">
+                    <p>₹1,299</p>
+                    <button>Add to Cart</button>
+                    <button>Buy Now</button>
+                </div>
+
+                <div class="product">
+                    <h4>Oversized Hoodies</h4>
+                    <img src="download (2).jpg" alt="Oversized Hoodie">
+                    <p>₹1,699</p>
+                    <button>Add to Cart</button>
+                    <button>Buy Now</button>
+                </div>
+
+                <div class="product">
+                    <h4>Formal Blazers</h4>
+                    <img src="download (3).jpg" alt="Formal Blazer">
+                    <p>₹2,199</p>
+                    <button>Add to Cart</button>
+                    <button>Buy Now</button>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h3>❓ Frequently Asked Questions</h3>
+            <div id="faq-container"></div>
+        </section>
+
+        <section>
+            <h3>🆕 More Coming Soon</h3>
+            <p>Stay tuned for new arrivals every week. Make sure to bookmark and visit often!</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Thrift Heaven. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // Slider
+        const slides = [
+            { img: "download.jpg", text: "Vintage Denim Jacket" },
+            { img: "images.jpg", text: "Retro Graphic T-Shirts" },
+            { img: "download (2).jpg", text: "Oversized Hoodies" }
+        ];
+        let index = 0;
+        setInterval(() => {
+            index = (index + 1) % slides.length;
+            document.getElementById("slider-img").src = slides[index].img;
+            document.getElementById("slider-caption").textContent = slides[index].text;
+        }, 3000);
+
+        // FAQ section
+        const faqData = [
+            { question: "What is Thrift Heaven?", answer: "A curated thrift fashion store for men and women." },
+            { question: "Do you restock items?", answer: "No, most items are unique and sold once only." },
+            { question: "How long is delivery?", answer: "Typically 3-7 business days across India." }
+        ];
+
+        const container = document.getElementById('faq-container');
+        faqData.forEach(item => {
+            const q = document.createElement('div');
+            q.className = 'faq-item';
+            q.innerHTML = `
+                <h4 class="faq-question" style="cursor: pointer;">${item.question}</h4>
+                <p class="faq-answer" style="display:none;">${item.answer}</p>
+            `;
+            container.appendChild(q);
+        });
+
+        container.addEventListener('click', function (e) {
+            if (e.target.classList.contains('faq-question')) {
+                const answer = e.target.nextElementSibling;
+                answer.style.display = answer.style.display === 'none' ? 'block' : 'none';
+            }
+        });
+
+        // Change header dynamically
+        document.addEventListener('DOMContentLoaded', () => {
+            const header = document.querySelector("h2");
+            header.textContent = "🔥 Handpicked Men's Collection";
+        });
+    </script>
+</body>
+</html>

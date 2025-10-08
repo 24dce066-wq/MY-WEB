@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Thrift Heaven - Contact Us</title>
+    <style>
+        /* Reset and base styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f4f9;
+            color: #333;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        header {
+            background-color: #222; /* same as Men & Sneakers */
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+        }
+
+        header h1 {
+            font-size: 32px;
+            letter-spacing: 2px;
+        }
+
+        header ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            background-color: #333; /* same as Men & Sneakers */
+            padding: 10px 0;
+            margin-top: 12px;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        header ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 8px 16px;
+            border-radius: 4px;
+            transition: color 0.3s ease;
+            display: inline-block;
+        }
+
+        header ul li a:hover,
+        header ul li a.active {
+            color: #ffc107; /* yellow hover/active color */
+            text-decoration: none;
+        }
+
+        main {
+            flex: 1;
+            max-width: 900px;
+            margin: 40px auto;
+            background-color: white;
+            padding: 30px 25px;
+            border-radius: 10px;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+        }
+
+        main h2 {
+            color: #1a237e;
+            margin-bottom: 15px;
+            border-bottom: 3px solid #ffc107; /* changed to yellow */
+            padding-bottom: 8px;
+            font-size: 2rem;
+        }
+
+        main h3 {
+            color: #3949ab;
+            margin-top: 30px;
+            margin-bottom: 12px;
+            font-size: 1.5rem;
+        }
+
+        main p {
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+            color: #555;
+        }
+
+        main ul {
+            list-style: none;
+            padding-left: 0;
+            font-size: 1.1rem;
+            color: #444;
+        }
+
+        main ul li {
+            margin-bottom: 10px;
+        }
+
+        main ul li a {
+            color: #ffc107; /* yellow links */
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        main ul li a:hover {
+            color: #b38600;
+            text-decoration: underline;
+        }
+
+        footer {
+            background-color: #222; /* same as header */
+            color: white;
+            text-align: center;
+            padding: 18px 10px;
+            font-size: 0.9rem;
+            box-shadow: inset 0 1px 4px rgb(255 255 255 / 0.1);
+            margin-top: auto;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            header ul {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            main {
+                margin: 20px 15px;
+                padding: 20px 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Thrift Heaven</h1>
+        <ul>
+            <li><a href="thrift.html">Home</a></li>
+            <li><a href="thrift2.html">Men</a></li>
+            <li><a href="thrift3.html">Women</a></li>
+            <li><a href="thrift4.html">Sneakers</a></li>
+            <li><a href="thrift5.html">Premium Collection</a></li>
+            <li><a href="thriftcart.html">Cart</a></li>
+            <li><a href="thrift6.html" class="active">Contact</a></li>
+               <li><a href="thriftregister.php">Logout</a></li>
+        </ul>
+    </header>
+
+    <main>
+        <section>
+            <h2>Contact Us</h2>
+            <p>We’d love to hear from you! Reach out with any questions, feedback, or order inquiries.</p>
+        </section>
+
+        <section>
+            <h3>Get in Touch</h3>
+            <ul>
+                <li><strong>Email:</strong> support@thrifthaven.com</li>
+                <li><strong>Phone:</strong> +91-9876543210</li>
+                <li><strong>Address:</strong> Thrift Haven HQ, 2nd Floor, Urban Plaza, New Delhi, India</li>
+            </ul>
+        </section>
+
+        <section>
+            <h3>Follow Us</h3>
+            <ul>
+                <li><a href="#">Instagram</a></li>
+                <li><a href="#">Facebook</a></li>
+                <li><a href="#">Twitter</a></li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Thrift Heaven. All rights reserved.</p>
+    </footer>
+</body>
+</html>

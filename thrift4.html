@@ -1,0 +1,215 @@
+<?php
+// Include database + session
+include 'config.php';
+?>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Thrift Haven - Sneakers Collection</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            margin: 0;
+            background-color: #f4f4f9;
+            color: #333;
+        }
+
+        header {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 32px;
+        }
+
+        nav ul {
+            list-style: none;
+            background-color: #333;
+            padding: 10px 0;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        nav ul li {
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav ul li a.active,
+        nav ul li a:hover {
+            color: #ffc107;
+            text-decoration: none;
+        }
+
+        main {
+            max-width: 1200px;
+            margin: auto;
+            padding: 30px 20px;
+        }
+
+        h2, h3 {
+            color: #1a237e;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 30px;
+            margin-top: 20px;
+        }
+
+        .product {
+            background-color: #fff;
+            border-radius: 10px;
+            padding: 15px;
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .product:hover {
+            transform: translateY(-5px);
+        }
+
+        .product img {
+            width: 100%;
+            height: 230px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .product h4 {
+            margin: 10px 0 5px;
+            font-size: 18px;
+            color: #0d47a1;
+        }
+
+        .product p {
+            font-size: 16px;
+            margin: 5px 0 10px;
+        }
+
+        .product button {
+            padding: 8px 12px;
+            margin: 5px;
+            border: none;
+            background-color: #1e88e5;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+
+        .product button:hover {
+            background-color: #0d47a1;
+        }
+
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Thrift Haven</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="thrift.html">Home</a></li>
+            <li><a href="thrift2.html">Men</a></li>
+            <li><a href="thrift3.html">Women</a></li>
+            <li><a href="thrift4.html" class="active">Sneakers</a></li>
+            <li><a href="thrift5.html">Premium Collection</a></li>
+            <li><a href="thriftcart.html">Cart</a></li>
+            <li><a href="thrift6.html">Contact</a></li>
+            
+          
+                <li><a href="thriftregister.php">Logout</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section>
+            <h2>👟 Sneakers Collection</h2>
+            <p>Shop premium thrifted sneakers from top brands at unbeatable prices.</p>
+        </section>
+
+        <section>
+            <h3>Top Picks</h3>
+            <div class="product-grid">
+
+                <div class="product">
+                    <h4>Nike Air Force 1</h4>
+                    <img src="download (8).jpg" alt="Nike Air Force 1">
+                    <p>Price: ₹9,999</p>
+                    <button>Add to Cart</button>
+                    <button>Buy Now</button>
+                </div>
+
+                <div class="product">
+                    <h4>Adidas Superstars</h4>
+                    <img src="download (9).jpg" alt="Adidas Superstars">
+                    <p>Price: ₹6,999</p>
+                    <button>Add to Cart</button>
+                    <button>Buy Now</button>
+                </div>
+
+                <div class="product">
+                    <h4>Converse Chuck Taylor</h4>
+                    <img src="download (10).jpg" alt="Converse Chuck Taylor">
+                    <p>Price: ₹4,999</p>
+                    <button>Add to Cart</button>
+                    <button>Buy Now</button>
+                </div>
+
+                <div class="product">
+                    <h4>Puma RS-X</h4>
+                    <img src="download (11).jpg" alt="Puma RS-X">
+                    <p>Price: ₹3,499</p>
+                    <button>Add to Cart</button>
+                    <button>Buy Now</button>
+                </div>
+
+                <div class="product">
+                    <h4>New Balance 574</h4>
+                    <img src="download (12).jpg" alt="New Balance 574">
+                    <p>Price: ₹7,299</p>
+                    <button>Add to Cart</button>
+                    <button>Buy Now</button>
+                </div>
+
+            </div>
+        </section>
+
+        <section>
+            <h3>Authentic. Stylish. Sustainable.</h3>
+            <p>All sneakers are verified and gently used. Walk in style without breaking the bank.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Thrift Haven. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
